@@ -1,6 +1,6 @@
 # oωo (owo-lib)
 
-Utility-, UI- (`owo-ui`/Braid), Config- und Networking-Bibliothek für Fabric (Mod-ID `owo`, liefert außerdem `owo-impl` und `owo-lib`). Inoffizieller **Minecraft-26.3-Port** im öffentlichen Fork `OctoMiku01/owo-lib` (Basis: Upstream `wisp-forest/owo-lib` PR #500 / Branch `26.2`), genutzt von `friends-for-life` und `The-Aether` bis zum offiziellen 26.3-Release.
+Utility-, UI- (`owo-ui`/Braid), Config- und Networking-Bibliothek für Fabric (Mod-ID `owo`, liefert außerdem `owo-impl` und `owo-lib`). Inoffizieller **Minecraft-26.3-Port** im öffentlichen Fork `OctoMiku01/owo-lib` (Basis: Upstream `wisp-forest/owo-lib` PR #500 / Branch `26.2`), genutzt von eigenen Mods wie `friends-for-life` bis zum offiziellen 26.3-Release.
 
 ## Tech-Stack & Architektur
 
@@ -16,6 +16,7 @@ Utility-, UI- (`owo-ui`/Braid), Config- und Networking-Bibliothek für Fabric (M
 
 ## Build, Test & Ausführung
 
+- **JDK 25 für Gradle**: Falls System-Java älter ist, vor `.\gradlew.bat` `JAVA_HOME` auf JDK 25 setzen.
 - **Bibliothek bauen**: `.\gradlew.bat :build` (Jars inkl. Sources unter `build/libs/`).
 - **Unit-Tests ausführen**: `.\gradlew.bat test`.
 - **Testmod starten**: `.\gradlew.bat runTestmodClient` bzw. `.\gradlew.bat runTestmodServer`.
@@ -31,9 +32,9 @@ Utility-, UI- (`owo-ui`/Braid), Config- und Networking-Bibliothek für Fabric (M
   - `fork` = `https://github.com/OctoMiku01/owo-lib.git` (eigener Fork – immer explizit `fork` nutzen!)
 - **Aktiver Branch**: `port/26.3` (aus `pr-500` entstanden; nicht mit `braid-ui` verwechseln).
 - **Versionierung**: `mod_version=0.13.1-port.1` → Mod-Version `0.13.1-port.1+26.3`. Das `-port.1`-Prerelease sortiert absichtlich **unter** einem künftigen offiziellen `0.13.1+26.3`, damit Fabric Loader das offizielle Release bevorzugt, sobald es installiert ist.
-- **JitPack-Release**: `jitpack.yml` installiert Java `25.0.1-tem` via SDKMAN und baut mit `./gradlew :build publishToMavenLocal -x test`.
+- **JitPack-Release**: `jitpack.yml` installiert Java `25.0.1-tem` via SDKMAN und baut mit `./gradlew :build publishToMavenLocal -x test`. Ein neuer JitPack-Release entsteht automatisch durch das Pushen eines neuen Git-Tags nach `fork`.
   - Aktiver Tag: `0.13.1-port.1-26.3-r2` → Koordinaten `com.github.OctoMiku01.owo-lib:owo-lib:0.13.1-port.1-26.3-r2`.
-  - Tag `0.13.1-port.1-26.3` (ohne `-r2`) nicht verwenden (hatte falsches `artifactId` vor Commit `574c877d`).
+  - Tag `0.13.1-port.1-26.3` (ohne `-r2`) nicht verwenden (hatte vor Commit `574c877d` das falsche `artifactId` `"build"`).
 
 ## Wichtige Konventionen & Besonderheiten
 
