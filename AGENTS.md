@@ -38,6 +38,7 @@ Utility-, UI- (`owo-ui`/Braid), Config- und Networking-Bibliothek für Fabric (M
 
 ## Wichtige Konventionen & Besonderheiten
 
+- **`AGENTS.md` immer mitpflegen:** Sie ist die geräteübergreifende Erinnerung für dieses Projekt. Bei jeder Änderung an Architektur, Befehlen, Versionen, Branches, Entscheidungen oder Stolperfallen im selben Commit aktualisieren und Veraltetes ersetzen statt nur anzuhängen; keine Secrets oder privaten Daten eintragen. Gepusht wird nur nach Freigabe des Nutzers.
 - **Keine Modrinth-/CurseForge-Releases**: Dieser Fork wird ausschließlich über GitHub/JitPack als Übergangs-Abhängigkeit für eigene Mods genutzt. Sobald Wisp Forest offiziell 26.3 veröffentlicht, werden abhängige Mods wieder auf `io.wispforest:owo-lib` umgestellt.
 - **Kontakt-Links**: `src/main/resources/fabric.mod.json` verweist auf `OctoMiku01/owo-lib`; keinen Upstream-Discord-Link wieder aufnehmen.
 - **Technische Port-Doku**: Details zu RenderPearl, SDL-Input, Uniform-Accessoren, Rezept-Parsing und Mixin-Audits stehen in `PORTING_26_3.md`.
